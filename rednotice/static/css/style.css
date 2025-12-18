@@ -1,0 +1,232 @@
+:root {
+	/* --black: #0a0a0a;
+	--black: #0c1015; */
+	--white: #dde9fa;
+	--blue-grey: #cedcef;
+    --frostgrey: #cbd8ea;
+	--greengrey: #303c3c;
+	/* --red: #ff0044; */
+	--red: #e92229;
+	--orange: #ff9f00;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Hanken Grotesk', sans-serif;
+}
+
+input {
+	color: var(--greengrey);
+	font-weight: bold;
+	text-transform: uppercase;
+}
+
+html {
+	width: 100vw;
+	height: 100vh;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+	width: 100%;
+	height: 100%;
+	padding: 0;
+	background: var(--white);
+	color: var(--greengrey);
+}
+
+.button-prev-page {
+	position: absolute;
+	top: 30px;
+	left: 30px;
+	color: var(--greengrey);
+    background-color: var(--white);
+	padding: .2em .8em;
+	font-weight: bold;
+	border-radius: 5px;
+	border: none;
+}
+
+.button-prev-page:hover {
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+/* ##################################################################### */
+/* NAVIGATION BAR */
+/* ##################################################################### */
+.navigation-bar {
+    width: 100%;
+    height: 80px;
+    background: var(--grey);
+    position: fixed;
+    bottom: 2px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+.buttons-navigation {
+    width: 100%;
+    padding: .4em 3em;
+    /* background-color: var(--frostgrey); */
+    backdrop-filter: blur(25px);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: center;
+    gap: 1em;
+    border-radius: 5px;
+    list-style-type: none;
+}
+
+.buttons-navigation a  {
+    display: grid;
+    padding: .3em;
+    justify-content: center;
+    color: var(--greengrey);
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.buttons-navigation li:hover {
+    color: var(--greengrey);
+    font-weight: bold;
+}
+
+/* ##################################################################### */
+/* LANDING PAGE */
+/* ##################################################################### */
+.content {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	display: block;
+	/* border: 1px solid red; */
+    margin: 5em 0;
+    padding: 1em;
+    width: 95vw;
+    height: 100vh;
+}
+
+.red-notice {
+    background-color: var(--red);
+    color: var(--white);
+    padding: 0 .1em;
+    border-radius: 2px;
+}
+
+.source-fugitive-container {
+    padding: 1.8em;
+    margin-bottom: 2em;
+    border: 1px solid #b7bec6;
+    border-radius: 5px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5em;
+}
+
+.source-fugitive-container p {
+    color: var(--greengrey)
+}
+
+.source-most-wanted .source-title {
+    width: fit-content;
+    margin-top: 1em;
+    padding: 0 .4em;
+    position: relative;
+    top: 16px;
+    left: 70px;
+    background-color: var(--white);
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 1.6em;
+}
+
+.profile-cards {
+    align-items: center;
+    /* background-color: #b7bec6; */
+    background-color: var(--blue-grey);
+    backdrop-filter: blur(10px);
+    min-height: 700px;
+    border-radius: 5px;;
+    display: grid;
+    grid-template-rows: 2fr 1fr;
+}
+
+.image-container {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    /* opacity: .3; */
+    background-color: var(--greengrey);
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    padding: 1em;
+    background-color: violet;
+}
+
+.info-container {
+    padding: 1em 2em;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    justify-content: start;
+    align-items: center;
+    text-align: start;
+}
+
+.info-container p {
+    text-transform: uppercase;
+    margin-bottom: .5em;
+}
+
+.info-data {
+    text-align: start;
+}
+
+/* ##################################################################### */
+/* ABOUT PAGE */
+/* ##################################################################### */
+.about-content {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	/* border: 1px solid red; */
+	/* display: grid; */
+	/* justify-content: center; */
+	/* align-items: center; */
+}
+
+.about-content p {
+	text-transform: uppercase;
+	margin-bottom: 2em;
+}
+
+.sources li {
+	list-style-type: none;
+}
+
+.sources li a{
+	text-decoration: none;
+	text-transform: uppercase;
+	color: var(--red);
+}
+
+.sources li a:hover {
+	font-style: bold;
+	text-decoration: underline;
+}
